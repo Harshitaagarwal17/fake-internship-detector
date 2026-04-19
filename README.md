@@ -1,53 +1,24 @@
-🛡️ AI-Based Fake Internship Detection System
-📌 Project Overview
-This project is a web-based system that analyzes internship postings and predicts whether they are real or fraudulent (scam) using Natural Language Processing (NLP) and a Machine Learning model (Naive Bayes with TF‑IDF concepts).
+# 🕵️‍♂️ Fake Internship Detector
 
-It helps students avoid fake internships by identifying suspicious patterns such as payment requests, unrealistic salaries, and lack of company details.
+A web-based application that helps students identify and avoid fraudulent internship postings by analyzing listings for suspicious patterns and red flags.
 
-🚀 Features
-🔍 Core Features
-Analyze internship/job descriptions
+---
 
-Predict Real / Scam
+## 📌 Overview
+Fake Internship Detector is designed to protect students from scams by evaluating internship details such as stipend, company information, and job description. It highlights potential risks and provides a simple risk assessment.
 
-Display confidence percentage
+---
 
-Fast and simple web interface
+## 🚀 Features
+- 🔍 Detects suspicious internship listings  
+- 💰 Flags unrealistic stipends  
+- 🏢 Identifies missing or vague company details  
+- 📄 Analyzes descriptions for scam patterns  
+- ⚡ User-friendly interface  
 
-🤖 AI Features
-NLP-based text processing
+---
 
-Naive Bayes classifier
-
-Trained on real-world job posting dataset
-
-Balanced training (real vs scam)
-
-🎨 UI Features
-Modern responsive design
-
-Color-coded results (Green = Real, Red = Scam)
-
-Animated confidence bar
-
-User-friendly interface
-
-🛠️ Technologies Used
-Frontend
-HTML
-
-CSS
-
-JavaScript
-
-Backend
-Node.js
-
-Express.js
-
-AI / NLP
-Natural (NLP library)
-
-Naive Bayes Classifier
-
-CSV dataset
+## 🛠️ Tech Stack
+- Frontend: HTML, CSS, JavaScript  
+- Backend: (Add if used - Node.js / Flask)  
+- Logic: Rule-based validation  
