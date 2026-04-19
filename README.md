@@ -1,16 +1,53 @@
-# React + Vite
+🛡️ AI-Based Fake Internship Detection System
+📌 Project Overview
+This project is a web-based system that analyzes internship postings and predicts whether they are real or fraudulent (scam) using Natural Language Processing (NLP) and a Machine Learning model (Naive Bayes with TF‑IDF concepts).
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+It helps students avoid fake internships by identifying suspicious patterns such as payment requests, unrealistic salaries, and lack of company details.
 
-Currently, two official plugins are available:
+🚀 Features
+🔍 Core Features
+Analyze internship/job descriptions
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Predict Real / Scam
 
-## React Compiler
+Display confidence percentage
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Fast and simple web interface
 
-## Expanding the ESLint configuration
+🤖 AI Features
+NLP-based text processing
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Naive Bayes classifier
+
+Trained on real-world job posting dataset
+
+Balanced training (real vs scam)
+
+🎨 UI Features
+Modern responsive design
+
+Color-coded results (Green = Real, Red = Scam)
+
+Animated confidence bar
+
+User-friendly interface
+
+🛠️ Technologies Used
+Frontend
+HTML
+
+CSS
+
+JavaScript
+
+Backend
+Node.js
+
+Express.js
+
+AI / NLP
+Natural (NLP library)
+
+Naive Bayes Classifier
+
+CSV dataset
